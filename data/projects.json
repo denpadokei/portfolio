@@ -1,5 +1,27 @@
 [
   {
+    "name": "logical-grammar-skill",
+    "full_name": "denpadokei/logical-grammar-skill",
+    "description": "",
+    "language": "",
+    "topics": [],
+    "stars": 0,
+    "forks": 0,
+    "watchers": 0,
+    "isFork": false,
+    "isTemplate": false,
+    "hasPages": false,
+    "homepage": "",
+    "license": "",
+    "created": "2026-11-29",
+    "pushed": "2026-11-29",
+    "updated": "2026-11-29",
+    "size": 10,
+    "defaultBranch": "main",
+    "url": "https://github.com/denpadokei/logical-grammar-skill",
+    "ownerAvatar": "https://avatars.githubusercontent.com/u/55026301?v=4"
+  },
+  {
     "name": "openchamber-itachou-mod",
     "full_name": "denpadokei/openchamber-itachou-mod",
     "description": "OpenChamber 痛PC MOD - full-screen background image + translucent UI skin for the OpenChamber desktop app",
