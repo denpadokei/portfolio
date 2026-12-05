@@ -523,7 +523,7 @@
     "topics": [
       "beatsaber-mod"
     ],
-    "stars": 7,
+    "stars": 6,
     "forks": 3,
     "watchers": 0,
     "isFork": false,
@@ -533,7 +533,7 @@
     "license": "MIT",
     "created": "2021-02-24",
     "pushed": "2026-11-14",
-    "updated": "2026-11-21",
+    "updated": "2026-12-04",
     "size": 201,
     "defaultBranch": "master",
     "url": "https://github.com/denpadokei/BeatmapInformation",
