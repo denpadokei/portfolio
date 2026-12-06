@@ -21,9 +21,9 @@
     "homepage": "",
     "license": "MIT",
     "created": "2026-11-13",
-    "pushed": "2026-12-02",
+    "pushed": "2026-12-06",
     "updated": "2026-11-18",
-    "size": 85,
+    "size": 121,
     "defaultBranch": "main",
     "url": "https://github.com/denpadokei/openchamber-itachou-mod",
     "ownerAvatar": "https://avatars.githubusercontent.com/u/55026301?v=4"
@@ -134,7 +134,7 @@
       "twitch"
     ],
     "stars": 1,
-    "forks": 0,
+    "forks": 1,
     "watchers": 0,
     "isFork": true,
     "isTemplate": false,
