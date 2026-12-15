@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-14T19:25:15.282Z",
+  "generatedAt": "2026-12-15T23:14:16.248Z",
   "user": "denpadokei",
-  "total": 139,
-  "original": 72,
+  "total": 141,
+  "original": 74,
   "forks": 67,
   "totalStars": 135,
   "totalForks": 49,
@@ -12,19 +12,19 @@
       89
     ],
     [
+      "Python",
+      4
+    ],
+    [
       "JavaScript",
       3
     ],
     [
-      "Python",
-      3
-    ],
-    [
-      "Rust",
+      "GDScript",
       1
     ],
     [
-      "PowerShell",
+      "Rust",
       1
     ],
     [
@@ -66,6 +66,10 @@
       3
     ],
     [
+      "ai-agents",
+      2
+    ],
+    [
       "openchamber",
       2
     ],
@@ -78,16 +82,44 @@
       2
     ],
     [
-      "ai-agents",
-      2
-    ],
-    [
       "bsipa",
       2
     ],
     [
       "modding",
       2
+    ],
+    [
+      "2d",
+      1
+    ],
+    [
+      "action-game",
+      1
+    ],
+    [
+      "gdscript",
+      1
+    ],
+    [
+      "godot",
+      1
+    ],
+    [
+      "godot4",
+      1
+    ],
+    [
+      "pixel-art",
+      1
+    ],
+    [
+      "dotfiles",
+      1
+    ],
+    [
+      "opencode",
+      1
     ],
     [
       "css",
@@ -123,14 +155,6 @@
     ],
     [
       "overlay",
-      1
-    ],
-    [
-      "dotfiles",
-      1
-    ],
-    [
-      "opencode",
       1
     ],
     [
@@ -180,26 +204,6 @@
     [
       "yukarinette",
       1
-    ],
-    [
-      "voiceroid2",
-      1
-    ],
-    [
-      "glimesh",
-      1
-    ],
-    [
-      "memory",
-      1
-    ],
-    [
-      "unity",
-      1
-    ],
-    [
-      "windows",
-      1
     ]
   ],
   "years": [
@@ -225,7 +229,7 @@
     ],
     [
       "2026",
-      13
+      15
     ]
   ]
 }
