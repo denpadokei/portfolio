@@ -1,5 +1,27 @@
 [
   {
+    "name": "blender-skills",
+    "full_name": "denpadokei/blender-skills",
+    "description": "OpenCode agent skills for Blender (MCP + headless CLI workflows), MIT licensed",
+    "language": "Python",
+    "topics": [],
+    "stars": 0,
+    "forks": 0,
+    "watchers": 0,
+    "isFork": false,
+    "isTemplate": false,
+    "hasPages": false,
+    "homepage": "",
+    "license": "MIT",
+    "created": "2026-12-16",
+    "pushed": "2026-12-16",
+    "updated": "2026-12-16",
+    "size": 13,
+    "defaultBranch": "main",
+    "url": "https://github.com/denpadokei/blender-skills",
+    "ownerAvatar": "https://avatars.githubusercontent.com/u/55026301?v=4"
+  },
+  {
     "name": "blade-echo",
     "full_name": "denpadokei/blade-echo",
     "description": "刃響 — BLADE ECHO: a fast 2D pixel-art sword action game built with Godot 4.7.2",
