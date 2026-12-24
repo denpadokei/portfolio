@@ -1,5 +1,30 @@
 [
   {
+    "name": "EnhancedStreamChat-v3",
+    "full_name": "denpadokei/EnhancedStreamChat-v3",
+    "description": "Enhanced Stream Chat is a rich text chat integration mod for Beat Saber, with full unicode, emote, and emoji support.",
+    "language": "C#",
+    "topics": [
+      "beatsaber-mod",
+      "twitch"
+    ],
+    "stars": 19,
+    "forks": 3,
+    "watchers": 0,
+    "isFork": true,
+    "isTemplate": false,
+    "hasPages": false,
+    "homepage": "",
+    "license": "MIT",
+    "created": "2020-11-04",
+    "pushed": "2026-12-23",
+    "updated": "2026-11-21",
+    "size": 159337,
+    "defaultBranch": "master",
+    "url": "https://github.com/denpadokei/EnhancedStreamChat-v3",
+    "ownerAvatar": "https://avatars.githubusercontent.com/u/55026301?v=4"
+  },
+  {
     "name": "SongRequestManagerV2",
     "full_name": "denpadokei/SongRequestManagerV2",
     "description": "ChatCoreに対応したリクエストマネージャー",
@@ -23,31 +48,6 @@
     "size": 2301,
     "defaultBranch": "master",
     "url": "https://github.com/denpadokei/SongRequestManagerV2",
-    "ownerAvatar": "https://avatars.githubusercontent.com/u/55026301?v=4"
-  },
-  {
-    "name": "EnhancedStreamChat-v3",
-    "full_name": "denpadokei/EnhancedStreamChat-v3",
-    "description": "Enhanced Stream Chat is a rich text chat integration mod for Beat Saber, with full unicode, emote, and emoji support.",
-    "language": "C#",
-    "topics": [
-      "beatsaber-mod",
-      "twitch"
-    ],
-    "stars": 19,
-    "forks": 3,
-    "watchers": 0,
-    "isFork": true,
-    "isTemplate": false,
-    "hasPages": false,
-    "homepage": "",
-    "license": "MIT",
-    "created": "2020-11-04",
-    "pushed": "2026-12-22",
-    "updated": "2026-11-21",
-    "size": 159304,
-    "defaultBranch": "master",
-    "url": "https://github.com/denpadokei/EnhancedStreamChat-v3",
     "ownerAvatar": "https://avatars.githubusercontent.com/u/55026301?v=4"
   },
   {
