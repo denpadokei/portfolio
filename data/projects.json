@@ -1,5 +1,29 @@
 [
   {
+    "name": "FontNao-ru",
+    "full_name": "denpadokei/FontNao-ru",
+    "description": "フォントなお～る",
+    "language": "C#",
+    "topics": [
+      "beatsaber-mod"
+    ],
+    "stars": 3,
+    "forks": 0,
+    "watchers": 0,
+    "isFork": false,
+    "isTemplate": false,
+    "hasPages": false,
+    "homepage": "",
+    "license": "MIT",
+    "created": "2023-11-10",
+    "pushed": "2026-12-29",
+    "updated": "2026-11-21",
+    "size": 40021,
+    "defaultBranch": "main",
+    "url": "https://github.com/denpadokei/FontNao-ru",
+    "ownerAvatar": "https://avatars.githubusercontent.com/u/55026301?v=4"
+  },
+  {
     "name": "EnhancedStreamChat-v3",
     "full_name": "denpadokei/EnhancedStreamChat-v3",
     "description": "Enhanced Stream Chat is a rich text chat integration mod for Beat Saber, with full unicode, emote, and emoji support.",
@@ -1112,30 +1136,6 @@
     "size": 38,
     "defaultBranch": "master",
     "url": "https://github.com/denpadokei/GeforceExperienceHotKey",
-    "ownerAvatar": "https://avatars.githubusercontent.com/u/55026301?v=4"
-  },
-  {
-    "name": "FontNao-ru",
-    "full_name": "denpadokei/FontNao-ru",
-    "description": "フォントなお～る",
-    "language": "C#",
-    "topics": [
-      "beatsaber-mod"
-    ],
-    "stars": 3,
-    "forks": 0,
-    "watchers": 0,
-    "isFork": false,
-    "isTemplate": false,
-    "hasPages": false,
-    "homepage": "",
-    "license": "MIT",
-    "created": "2023-11-10",
-    "pushed": "2026-11-14",
-    "updated": "2026-11-21",
-    "size": 40018,
-    "defaultBranch": "main",
-    "url": "https://github.com/denpadokei/FontNao-ru",
     "ownerAvatar": "https://avatars.githubusercontent.com/u/55026301?v=4"
   },
   {
